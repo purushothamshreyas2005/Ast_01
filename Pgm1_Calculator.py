@@ -1,17 +1,13 @@
 def add(a, b):
     return a + b
-
 def subtract(a, b):
     return a - b
-
 def multiply(a, b):     # NEW
     return a * b
-
 def divide(a, b):       # NEW
     if b == 0:
         return "Error: Division by zero!"
     return a / b
-
 while True:
     print("\n=== CALCULATOR MENU ===")
     print("1. Addition")
@@ -19,9 +15,7 @@ while True:
     print("3. Multiplication")
     print("4. Division")
     print("5. Exit")
-
     choice = int(input("Enter choice: "))
-
     if choice == 5:
         print("Exiting...")
         break
